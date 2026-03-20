@@ -221,7 +221,7 @@ function App() {
             </p>
           </div>
           <p className="text-sm text-gray-600 font-mono">
-            TypeRacer Pro v1.0 - Your journey to typing mastery starts here
+            TypeRacer Your journey to typing mastery starts here
           </p>
         </div>
       </footer>
